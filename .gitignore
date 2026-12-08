@@ -1,0 +1,42 @@
+# 密钥与证书：任何情况下都不进仓库
+*.p12
+*.jks
+*.keystore
+*.p7b
+*.cer
+*.pem
+*.key
+
+# 第三方二进制与源码副本
+*.hap
+*.jar
+*.apk
+*.bin
+*.so
+*.dll
+node_modules/
+前端/
+适配器配置/
+资料/
+
+# 现场数据与原件
+*.docx
+*.doc
+*.pdf
+*.db
+*.tsv
+产物/
+备份/
+过程记录/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# 环境
+.env
+*.local
+__pycache__/
+*.pyc
+.vscode/
+.idea/
