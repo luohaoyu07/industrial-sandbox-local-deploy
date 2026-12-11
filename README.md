@@ -48,4 +48,4 @@ tools/               脚本工具
 
 ## 许可
 
-代码 MIT，文档 CC BY 4.0，署名：物联网工程本地化部署实践。详见 `LICENSE.txt`。
+代码 MIT，文档 CC BY 4.0，署名：罗皓宇（luohaoyu07）。详见 `LICENSE.txt`。
